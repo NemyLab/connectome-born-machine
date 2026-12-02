@@ -1,0 +1,7 @@
+cap,pair_gates,lattice,cz,cz_depth
+3,50,square 12x10,157,28
+3,50,"heavy-hex (distance 7, 115 qubits)",216,39
+4,67,square 12x10,234,61
+4,67,"heavy-hex (distance 7, 115 qubits)",333,77
+6,101,square 12x10,440,109
+6,101,"heavy-hex (distance 7, 115 qubits)",643,155

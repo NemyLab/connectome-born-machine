@@ -1,0 +1,13 @@
+set,circuit,Gaussian graphical model on the same couplers,"IQP circuit, no noise","thresholded Gaussian, all pairs"
+"ibm_aachen, 34 areas",(all pairs),,,0.9924
+"ibm_aachen, 34 areas",count with homotopic pairs,0.4715,0.4081,
+"ibm_aachen, 34 areas",length-standardised count,0.3399,0.286,
+"ibm_aachen, 34 areas",proximity,0.1731,0.1564,
+"ibm_aachen, 34 areas",streamline count,0.189,0.1646,
+"ibm_berlin, 100 regions",(all pairs),,,0.989
+"ibm_berlin, 100 regions",streamline count,0.216,0.1506,
+"ibm_berlin, 34 areas",(all pairs),,,0.9924
+"ibm_berlin, 34 areas",count with homotopic pairs,0.5613,0.522,
+"ibm_berlin, 34 areas",length-standardised count,0.4126,0.3357,
+"ibm_berlin, 34 areas",proximity,0.1897,0.1691,
+"ibm_berlin, 34 areas",streamline count,0.3759,0.292,

@@ -1,0 +1,29 @@
+condition,circuit,active_share,explained
+z > 1.0,streamline count,0.1569,0.1668
+z > 1.0,proximity,0.1569,0.1587
+z > 1.0,length-standardised count,0.1569,0.2599
+z > 1.0,count with homotopic pairs,0.1569,0.3395
+z > 1.0,random_1,0.1569,0.0594
+z > 1.0,random_5,0.1569,0.0375
+z > 1.0,random_6,0.1569,0.1234
+z > 2.0,streamline count,0.0247,0.1374
+z > 2.0,proximity,0.0247,0.1441
+z > 2.0,length-standardised count,0.0247,0.3187
+z > 2.0,count with homotopic pairs,0.0247,0.5089
+z > 2.0,random_1,0.0247,0.0234
+z > 2.0,random_5,0.0247,0.0215
+z > 2.0,random_6,0.0247,0.1429
+"z > 1.5, no global signal regression",streamline count,0.0676,0.1234
+"z > 1.5, no global signal regression",proximity,0.0676,0.1168
+"z > 1.5, no global signal regression",length-standardised count,0.0676,0.1175
+"z > 1.5, no global signal regression",count with homotopic pairs,0.0676,0.1623
+"z > 1.5, no global signal regression",random_1,0.0676,0.0653
+"z > 1.5, no global signal regression",random_5,0.0676,0.0595
+"z > 1.5, no global signal regression",random_6,0.0676,0.0846
+z > 1.5 (main),streamline count,0.068,0.1646
+z > 1.5 (main),proximity,0.068,0.1564
+z > 1.5 (main),length-standardised count,0.068,0.286
+z > 1.5 (main),count with homotopic pairs,0.068,0.4081
+z > 1.5 (main),random_1,0.068,0.0389
+z > 1.5 (main),random_5,0.068,0.0274
+z > 1.5 (main),random_6,0.068,0.123

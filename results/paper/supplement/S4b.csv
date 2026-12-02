@@ -1,0 +1,7 @@
+part,comparison,difference,lo,hi
+"difference of means, 95 % interval",raw - proximity,0.0067,0.003,0.0104
+"difference of means, 95 % interval",raw - euclidean,0.0106,0.007,0.0142
+"difference of means, 95 % interval",binned - proximity,-0.0271,-0.0308,-0.0235
+"difference of means, 95 % interval",binned - euclidean,-0.0233,-0.0269,-0.0197
+"difference of means, 95 % interval",raw + homotopic - raw,0.0042,0.0004,0.008
+"difference of means, 95 % interval",volume - raw,-0.004,-0.0081,0.0

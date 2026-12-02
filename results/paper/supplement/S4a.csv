@@ -1,0 +1,8 @@
+part,weighting,mean,sd,lo,hi,searches_above_null_97_5,searches_above_null_max
+"coupler share, 20 searches","random placement (100,000)",0.0186,0.0032,0.013,0.0256,,
+"coupler share, 20 searches",raw,0.0933,0.0062,0.0845,0.1031,20.0,20.0
+"coupler share, 20 searches",volume,0.0893,0.0062,0.0771,0.1036,20.0,20.0
+"coupler share, 20 searches",binned,0.0594,0.006,0.0508,0.0734,20.0,20.0
+"coupler share, 20 searches",proximity,0.0865,0.0051,0.0775,0.0991,20.0,20.0
+"coupler share, 20 searches",euclidean,0.0827,0.0048,0.0711,0.0908,20.0,20.0
+"coupler share, 20 searches",raw + homotopic,0.0975,0.0053,0.0847,0.1056,20.0,20.0

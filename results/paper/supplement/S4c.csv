@@ -1,0 +1,10 @@
+part,placement,couplers,share_on_couplers,explained,explained_unnormalised
+"trained circuits, noise-free",raw,370,0.1023,0.0859,0.0854
+"trained circuits, noise-free",volume,370,0.0996,0.083,0.0825
+"trained circuits, noise-free",binned,370,0.0642,0.0624,0.062
+"trained circuits, noise-free",proximity,370,0.0869,0.0706,0.0701
+"trained circuits, noise-free",euclidean,370,0.0869,0.0743,0.0738
+"trained circuits, noise-free",raw + homotopic,370,0.1049,0.0934,0.0936
+"trained circuits, noise-free",random_1,370,0.0168,0.0119,0.0119
+"trained circuits, noise-free",random_2,370,0.0196,0.0163,0.0159
+"trained circuits, noise-free",random_3,370,0.0126,0.0093,0.0093

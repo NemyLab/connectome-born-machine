@@ -1,0 +1,32 @@
+[
+ {
+  "job_id": "dc4qadiu8vcc73eukh1g",
+  "usage": 24,
+  "metrics": {
+   "caller": "qiskit",
+   "qiskit_version": "qiskit_ibm_runtime-0.52.1,qiskit-2.6.2*,qiskit_aer-0.18.4",
+   "timestamps": {
+    "created": "2026-11-27T15:43:50.624394Z",
+    "finished": "2026-11-27T15:44:20.924375Z",
+    "running": "2026-11-27T15:43:52.698355Z"
+   },
+   "usage": {
+    "qpu_charge_time_seconds": 24,
+    "value": 0.387561,
+    "unit": "resource_units",
+    "status": "complete",
+    "details": [
+     {
+      "value": 0.387561,
+      "unit": "resource_units",
+      "metric": {
+       "id": "caffe3ca-729c-5750-8777-df63bbf8bfd9",
+       "value": 24
+      }
+     }
+    ]
+   },
+   "circuits_execution_time_ns": 21041191424
+  }
+ }
+]

@@ -1,0 +1,1061 @@
+{
+ "protocol": {
+  "set": "dev_ibm_berlin_34_plus",
+  "backend": "ibm_berlin",
+  "mode": "cz_twirled",
+  "fractional_gates": false,
+  "shots_per_circuit": 30000,
+  "repeats": 5,
+  "shots_per_pub": 6000,
+  "calibration_shots": 6000,
+  "dynamical_decoupling": "XY4",
+  "gate_twirling": true,
+  "measurement_twirling": false,
+  "rep_delay": null,
+  "order_seed": 2026,
+  "dry_run": false,
+  "created_utc": "2026-11-27T22:15:33.511507+00:00",
+  "versions": {
+   "qiskit": "2.6.2",
+   "qiskit_ibm_runtime": "0.52.1"
+  }
+ },
+ "circuits": [
+  {
+   "id": "dev_ibm_berlin_34_anatomy",
+   "n": 34,
+   "physical_qubits": [
+    118,
+    119,
+    104,
+    103,
+    108,
+    74,
+    63,
+    117,
+    73,
+    109,
+    114,
+    113,
+    115,
+    62,
+    72,
+    64,
+    65,
+    97,
+    87,
+    105,
+    89,
+    98,
+    76,
+    86,
+    107,
+    77,
+    99,
+    106,
+    88,
+    116,
+    96,
+    78,
+    85,
+    75
+   ],
+   "transpiler_seed": 0,
+   "two_qubit_gates": 100,
+   "two_qubit_depth": 22,
+   "estimated_fidelity": 0.36873339682181744,
+   "worst_two_qubit_error": 0.023046095645033376,
+   "uses_coupler_above_limit": false
+  },
+  {
+   "id": "dev_ibm_berlin_34_random_1",
+   "n": 34,
+   "physical_qubits": [
+    65,
+    108,
+    96,
+    116,
+    117,
+    109,
+    85,
+    99,
+    63,
+    75,
+    64,
+    114,
+    98,
+    86,
+    119,
+    87,
+    115,
+    97,
+    106,
+    62,
+    104,
+    76,
+    77,
+    72,
+    74,
+    118,
+    107,
+    73,
+    103,
+    105,
+    78,
+    88,
+    89,
+    113
+   ],
+   "transpiler_seed": 0,
+   "two_qubit_gates": 100,
+   "two_qubit_depth": 18,
+   "estimated_fidelity": 0.36836980496634153,
+   "worst_two_qubit_error": 0.023046095645033376,
+   "uses_coupler_above_limit": false
+  },
+  {
+   "id": "dev_ibm_berlin_34_random_2",
+   "n": 34,
+   "physical_qubits": [
+    113,
+    72,
+    106,
+    75,
+    73,
+    77,
+    117,
+    88,
+    114,
+    108,
+    74,
+    116,
+    62,
+    76,
+    115,
+    85,
+    109,
+    118,
+    78,
+    97,
+    87,
+    98,
+    107,
+    64,
+    65,
+    63,
+    96,
+    105,
+    119,
+    99,
+    104,
+    89,
+    86,
+    103
+   ],
+   "transpiler_seed": 0,
+   "two_qubit_gates": 100,
+   "two_qubit_depth": 24,
+   "estimated_fidelity": 0.36940114236424443,
+   "worst_two_qubit_error": 0.023046095645033376,
+   "uses_coupler_above_limit": false
+  },
+  {
+   "id": "dev_ibm_berlin_34_random_3",
+   "n": 34,
+   "physical_qubits": [
+    114,
+    98,
+    87,
+    118,
+    108,
+    106,
+    96,
+    75,
+    109,
+    99,
+    65,
+    77,
+    64,
+    62,
+    105,
+    103,
+    86,
+    107,
+    76,
+    78,
+    63,
+    115,
+    72,
+    119,
+    113,
+    88,
+    104,
+    116,
+    117,
+    73,
+    89,
+    74,
+    85,
+    97
+   ],
+   "transpiler_seed": 0,
+   "two_qubit_gates": 100,
+   "two_qubit_depth": 16,
+   "estimated_fidelity": 0.3683241798848835,
+   "worst_two_qubit_error": 0.023046095645033376,
+   "uses_coupler_above_limit": false
+  },
+  {
+   "id": "dev_ibm_berlin_34_random_4",
+   "n": 34,
+   "physical_qubits": [
+    116,
+    87,
+    118,
+    74,
+    78,
+    117,
+    119,
+    88,
+    75,
+    98,
+    108,
+    105,
+    107,
+    99,
+    113,
+    103,
+    114,
+    97,
+    106,
+    89,
+    104,
+    72,
+    63,
+    65,
+    77,
+    76,
+    86,
+    73,
+    64,
+    85,
+    109,
+    96,
+    62,
+    115
+   ],
+   "transpiler_seed": 0,
+   "two_qubit_gates": 100,
+   "two_qubit_depth": 22,
+   "estimated_fidelity": 0.3681765196160182,
+   "worst_two_qubit_error": 0.023046095645033376,
+   "uses_coupler_above_limit": false
+  },
+  {
+   "id": "dev_ibm_berlin_34_random_5",
+   "n": 34,
+   "physical_qubits": [
+    114,
+    62,
+    103,
+    77,
+    107,
+    86,
+    109,
+    117,
+    87,
+    76,
+    63,
+    97,
+    74,
+    115,
+    105,
+    98,
+    104,
+    108,
+    64,
+    65,
+    116,
+    75,
+    118,
+    73,
+    72,
+    89,
+    113,
+    85,
+    96,
+    99,
+    106,
+    78,
+    119,
+    88
+   ],
+   "transpiler_seed": 0,
+   "two_qubit_gates": 98,
+   "two_qubit_depth": 18,
+   "estimated_fidelity": 0.3692972925318776,
+   "worst_two_qubit_error": 0.023046095645033376,
+   "uses_coupler_above_limit": false
+  },
+  {
+   "id": "dev_ibm_berlin_34_random_6",
+   "n": 34,
+   "physical_qubits": [
+    107,
+    86,
+    96,
+    89,
+    74,
+    65,
+    85,
+    87,
+    72,
+    88,
+    115,
+    77,
+    113,
+    99,
+    64,
+    105,
+    109,
+    117,
+    63,
+    76,
+    108,
+    119,
+    118,
+    104,
+    75,
+    116,
+    98,
+    114,
+    103,
+    62,
+    97,
+    73,
+    106,
+    78
+   ],
+   "transpiler_seed": 0,
+   "two_qubit_gates": 100,
+   "two_qubit_depth": 16,
+   "estimated_fidelity": 0.36865877457002033,
+   "worst_two_qubit_error": 0.023046095645033376,
+   "uses_coupler_above_limit": false
+  },
+  {
+   "id": "dev_ibm_berlin_34_random_7",
+   "n": 34,
+   "physical_qubits": [
+    75,
+    65,
+    115,
+    118,
+    78,
+    77,
+    119,
+    105,
+    98,
+    63,
+    103,
+    113,
+    72,
+    87,
+    96,
+    85,
+    109,
+    114,
+    64,
+    107,
+    74,
+    106,
+    89,
+    76,
+    116,
+    97,
+    99,
+    86,
+    104,
+    62,
+    73,
+    117,
+    88,
+    108
+   ],
+   "transpiler_seed": 0,
+   "two_qubit_gates": 100,
+   "two_qubit_depth": 14,
+   "estimated_fidelity": 0.3680652889192751,
+   "worst_two_qubit_error": 0.023046095645033376,
+   "uses_coupler_above_limit": false
+  },
+  {
+   "id": "dev_ibm_berlin_34_random_8",
+   "n": 34,
+   "physical_qubits": [
+    115,
+    78,
+    105,
+    65,
+    98,
+    113,
+    74,
+    62,
+    119,
+    87,
+    103,
+    72,
+    89,
+    64,
+    75,
+    97,
+    104,
+    114,
+    76,
+    99,
+    118,
+    86,
+    109,
+    88,
+    77,
+    63,
+    73,
+    116,
+    107,
+    96,
+    106,
+    117,
+    85,
+    108
+   ],
+   "transpiler_seed": 0,
+   "two_qubit_gates": 100,
+   "two_qubit_depth": 14,
+   "estimated_fidelity": 0.36839437615485837,
+   "worst_two_qubit_error": 0.023046095645033376,
+   "uses_coupler_above_limit": false
+  },
+  {
+   "id": "dev_ibm_berlin_34_random_9",
+   "n": 34,
+   "physical_qubits": [
+    72,
+    103,
+    109,
+    99,
+    96,
+    86,
+    89,
+    65,
+    62,
+    78,
+    76,
+    88,
+    108,
+    107,
+    97,
+    106,
+    77,
+    114,
+    63,
+    85,
+    113,
+    98,
+    116,
+    75,
+    64,
+    73,
+    115,
+    74,
+    87,
+    104,
+    118,
+    105,
+    119,
+    117
+   ],
+   "transpiler_seed": 0,
+   "two_qubit_gates": 100,
+   "two_qubit_depth": 22,
+   "estimated_fidelity": 0.3685152818246436,
+   "worst_two_qubit_error": 0.023046095645033376,
+   "uses_coupler_above_limit": false
+  },
+  {
+   "id": "dev_ibm_berlin_34_random_10",
+   "n": 34,
+   "physical_qubits": [
+    119,
+    64,
+    77,
+    107,
+    116,
+    117,
+    109,
+    76,
+    73,
+    74,
+    118,
+    103,
+    75,
+    88,
+    96,
+    105,
+    99,
+    72,
+    78,
+    104,
+    89,
+    62,
+    85,
+    114,
+    108,
+    115,
+    113,
+    97,
+    87,
+    65,
+    98,
+    63,
+    106,
+    86
+   ],
+   "transpiler_seed": 0,
+   "two_qubit_gates": 100,
+   "two_qubit_depth": 18,
+   "estimated_fidelity": 0.3689369266170748,
+   "worst_two_qubit_error": 0.023046095645033376,
+   "uses_coupler_above_limit": false
+  },
+  {
+   "id": "var_ibm_berlin_34_proximity",
+   "n": 34,
+   "physical_qubits": [
+    98,
+    88,
+    105,
+    107,
+    97,
+    115,
+    118,
+    108,
+    96,
+    87,
+    106,
+    89,
+    99,
+    109,
+    119,
+    116,
+    117,
+    65,
+    78,
+    104,
+    85,
+    76,
+    114,
+    62,
+    63,
+    77,
+    86,
+    74,
+    75,
+    64,
+    73,
+    72,
+    113,
+    103
+   ],
+   "transpiler_seed": 0,
+   "two_qubit_gates": 100,
+   "two_qubit_depth": 30,
+   "estimated_fidelity": 0.368826474088615,
+   "worst_two_qubit_error": 0.023046095645033376,
+   "uses_coupler_above_limit": false
+  },
+  {
+   "id": "var_ibm_berlin_34_volume",
+   "n": 34,
+   "physical_qubits": [
+    109,
+    89,
+    76,
+    86,
+    98,
+    65,
+    64,
+    119,
+    63,
+    85,
+    73,
+    99,
+    108,
+    72,
+    62,
+    74,
+    75,
+    106,
+    105,
+    78,
+    88,
+    97,
+    103,
+    115,
+    77,
+    104,
+    87,
+    107,
+    96,
+    118,
+    117,
+    116,
+    114,
+    113
+   ],
+   "transpiler_seed": 0,
+   "two_qubit_gates": 100,
+   "two_qubit_depth": 26,
+   "estimated_fidelity": 0.3689951024669278,
+   "worst_two_qubit_error": 0.023046095645033376,
+   "uses_coupler_above_limit": false
+  },
+  {
+   "id": "var_ibm_berlin_34_binned",
+   "n": 34,
+   "physical_qubits": [
+    74,
+    107,
+    85,
+    116,
+    75,
+    119,
+    88,
+    113,
+    64,
+    118,
+    73,
+    77,
+    104,
+    72,
+    65,
+    108,
+    97,
+    105,
+    115,
+    117,
+    106,
+    76,
+    89,
+    86,
+    62,
+    87,
+    99,
+    63,
+    78,
+    103,
+    114,
+    96,
+    109,
+    98
+   ],
+   "transpiler_seed": 0,
+   "two_qubit_gates": 100,
+   "two_qubit_depth": 16,
+   "estimated_fidelity": 0.3693558056295242,
+   "worst_two_qubit_error": 0.023046095645033376,
+   "uses_coupler_above_limit": false
+  },
+  {
+   "id": "var_ibm_berlin_34_raw_homotopic",
+   "n": 34,
+   "physical_qubits": [
+    96,
+    65,
+    115,
+    76,
+    98,
+    109,
+    106,
+    62,
+    86,
+    99,
+    114,
+    64,
+    63,
+    97,
+    113,
+    107,
+    108,
+    78,
+    75,
+    105,
+    77,
+    88,
+    119,
+    116,
+    72,
+    85,
+    89,
+    104,
+    74,
+    73,
+    87,
+    103,
+    117,
+    118
+   ],
+   "transpiler_seed": 0,
+   "two_qubit_gates": 100,
+   "two_qubit_depth": 20,
+   "estimated_fidelity": 0.36790182377067565,
+   "worst_two_qubit_error": 0.023046095645033376,
+   "uses_coupler_above_limit": false
+  }
+ ],
+ "jobs": [
+  {
+   "job_id": "dc5022clqs7c738puls0",
+   "pubs": [
+    {
+     "id": "dev_ibm_berlin_34_random_5",
+     "repeat": 0
+    },
+    {
+     "id": "dev_ibm_berlin_34_anatomy",
+     "repeat": 3
+    },
+    {
+     "id": "dev_ibm_berlin_34_random_10",
+     "repeat": 4
+    },
+    {
+     "id": "dev_ibm_berlin_34_random_5",
+     "repeat": 4
+    },
+    {
+     "id": "var_ibm_berlin_34_proximity",
+     "repeat": 0
+    },
+    {
+     "id": "dev_ibm_berlin_34_random_2",
+     "repeat": 4
+    },
+    {
+     "id": "dev_ibm_berlin_34_random_3",
+     "repeat": 1
+    },
+    {
+     "id": "dev_ibm_berlin_34_random_3",
+     "repeat": 3
+    },
+    {
+     "id": "dev_ibm_berlin_34_random_3",
+     "repeat": 0
+    },
+    {
+     "id": "dev_ibm_berlin_34_random_1",
+     "repeat": 3
+    },
+    {
+     "id": "var_ibm_berlin_34_raw_homotopic",
+     "repeat": 2
+    },
+    {
+     "id": "dev_ibm_berlin_34_random_3",
+     "repeat": 2
+    },
+    {
+     "id": "var_ibm_berlin_34_proximity",
+     "repeat": 1
+    },
+    {
+     "id": "dev_ibm_berlin_34_random_10",
+     "repeat": 1
+    },
+    {
+     "id": "var_ibm_berlin_34_proximity",
+     "repeat": 3
+    },
+    {
+     "id": "var_ibm_berlin_34_proximity",
+     "repeat": 2
+    },
+    {
+     "id": "dev_ibm_berlin_34_random_9",
+     "repeat": 0
+    },
+    {
+     "id": "dev_ibm_berlin_34_random_2",
+     "repeat": 0
+    },
+    {
+     "id": "dev_ibm_berlin_34_random_7",
+     "repeat": 0
+    },
+    {
+     "id": "dev_ibm_berlin_34_random_6",
+     "repeat": 2
+    },
+    {
+     "id": "cal0"
+    },
+    {
+     "id": "cal1"
+    }
+   ]
+  },
+  {
+   "job_id": "dc50234u0a8c73994290",
+   "pubs": [
+    {
+     "id": "dev_ibm_berlin_34_random_2",
+     "repeat": 2
+    },
+    {
+     "id": "dev_ibm_berlin_34_random_6",
+     "repeat": 0
+    },
+    {
+     "id": "dev_ibm_berlin_34_random_6",
+     "repeat": 1
+    },
+    {
+     "id": "dev_ibm_berlin_34_random_1",
+     "repeat": 4
+    },
+    {
+     "id": "dev_ibm_berlin_34_random_9",
+     "repeat": 3
+    },
+    {
+     "id": "dev_ibm_berlin_34_random_7",
+     "repeat": 3
+    },
+    {
+     "id": "dev_ibm_berlin_34_random_7",
+     "repeat": 2
+    },
+    {
+     "id": "dev_ibm_berlin_34_random_1",
+     "repeat": 0
+    },
+    {
+     "id": "dev_ibm_berlin_34_random_7",
+     "repeat": 4
+    },
+    {
+     "id": "dev_ibm_berlin_34_random_3",
+     "repeat": 4
+    },
+    {
+     "id": "var_ibm_berlin_34_proximity",
+     "repeat": 4
+    },
+    {
+     "id": "dev_ibm_berlin_34_random_8",
+     "repeat": 3
+    },
+    {
+     "id": "dev_ibm_berlin_34_random_1",
+     "repeat": 2
+    },
+    {
+     "id": "dev_ibm_berlin_34_random_8",
+     "repeat": 4
+    },
+    {
+     "id": "dev_ibm_berlin_34_random_10",
+     "repeat": 2
+    },
+    {
+     "id": "dev_ibm_berlin_34_random_5",
+     "repeat": 3
+    },
+    {
+     "id": "dev_ibm_berlin_34_random_8",
+     "repeat": 1
+    },
+    {
+     "id": "dev_ibm_berlin_34_random_1",
+     "repeat": 1
+    },
+    {
+     "id": "var_ibm_berlin_34_binned",
+     "repeat": 4
+    },
+    {
+     "id": "var_ibm_berlin_34_binned",
+     "repeat": 2
+    },
+    {
+     "id": "cal0"
+    },
+    {
+     "id": "cal1"
+    }
+   ]
+  },
+  {
+   "job_id": "dc5023slqs7c738pulu0",
+   "pubs": [
+    {
+     "id": "var_ibm_berlin_34_volume",
+     "repeat": 1
+    },
+    {
+     "id": "var_ibm_berlin_34_volume",
+     "repeat": 4
+    },
+    {
+     "id": "dev_ibm_berlin_34_random_9",
+     "repeat": 1
+    },
+    {
+     "id": "dev_ibm_berlin_34_random_2",
+     "repeat": 1
+    },
+    {
+     "id": "var_ibm_berlin_34_raw_homotopic",
+     "repeat": 3
+    },
+    {
+     "id": "dev_ibm_berlin_34_random_9",
+     "repeat": 2
+    },
+    {
+     "id": "dev_ibm_berlin_34_anatomy",
+     "repeat": 1
+    },
+    {
+     "id": "var_ibm_berlin_34_raw_homotopic",
+     "repeat": 1
+    },
+    {
+     "id": "dev_ibm_berlin_34_random_4",
+     "repeat": 1
+    },
+    {
+     "id": "var_ibm_berlin_34_binned",
+     "repeat": 3
+    },
+    {
+     "id": "var_ibm_berlin_34_raw_homotopic",
+     "repeat": 4
+    },
+    {
+     "id": "var_ibm_berlin_34_binned",
+     "repeat": 1
+    },
+    {
+     "id": "dev_ibm_berlin_34_random_5",
+     "repeat": 2
+    },
+    {
+     "id": "dev_ibm_berlin_34_anatomy",
+     "repeat": 2
+    },
+    {
+     "id": "var_ibm_berlin_34_volume",
+     "repeat": 0
+    },
+    {
+     "id": "dev_ibm_berlin_34_random_7",
+     "repeat": 1
+    },
+    {
+     "id": "dev_ibm_berlin_34_random_10",
+     "repeat": 3
+    },
+    {
+     "id": "dev_ibm_berlin_34_random_4",
+     "repeat": 2
+    },
+    {
+     "id": "dev_ibm_berlin_34_random_6",
+     "repeat": 3
+    },
+    {
+     "id": "dev_ibm_berlin_34_anatomy",
+     "repeat": 0
+    },
+    {
+     "id": "cal0"
+    },
+    {
+     "id": "cal1"
+    }
+   ]
+  },
+  {
+   "job_id": "dc5024clqs7c738pulv0",
+   "pubs": [
+    {
+     "id": "var_ibm_berlin_34_volume",
+     "repeat": 2
+    },
+    {
+     "id": "dev_ibm_berlin_34_random_4",
+     "repeat": 4
+    },
+    {
+     "id": "dev_ibm_berlin_34_random_4",
+     "repeat": 0
+    },
+    {
+     "id": "var_ibm_berlin_34_binned",
+     "repeat": 0
+    },
+    {
+     "id": "dev_ibm_berlin_34_random_10",
+     "repeat": 0
+    },
+    {
+     "id": "dev_ibm_berlin_34_random_9",
+     "repeat": 4
+    },
+    {
+     "id": "dev_ibm_berlin_34_random_2",
+     "repeat": 3
+    },
+    {
+     "id": "dev_ibm_berlin_34_random_6",
+     "repeat": 4
+    },
+    {
+     "id": "dev_ibm_berlin_34_random_4",
+     "repeat": 3
+    },
+    {
+     "id": "var_ibm_berlin_34_raw_homotopic",
+     "repeat": 0
+    },
+    {
+     "id": "dev_ibm_berlin_34_random_8",
+     "repeat": 0
+    },
+    {
+     "id": "dev_ibm_berlin_34_random_5",
+     "repeat": 1
+    },
+    {
+     "id": "var_ibm_berlin_34_volume",
+     "repeat": 3
+    },
+    {
+     "id": "dev_ibm_berlin_34_anatomy",
+     "repeat": 4
+    },
+    {
+     "id": "dev_ibm_berlin_34_random_8",
+     "repeat": 2
+    },
+    {
+     "id": "cal0"
+    },
+    {
+     "id": "cal1"
+    }
+   ]
+  }
+ ]
+}

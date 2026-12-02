@@ -1,0 +1,11 @@
+circuit,qubits,pair_gates,cz_after_routing,cz_depth
+"hidden only, H=4",104,400,1674,656
+"hidden only, H=8",108,800,3185,697
+"hidden only, H=16",116,1600,6273,1099
+SC 10%,100,495,3231,491
+SC 10% + H=4,104,895,5871,1349
+SC 10% + H=8,108,1295,7922,1560
+SC 10% + H=16,116,2095,11215,2075
+SC 20%,100,990,8553,1511
+lattice-native,120,200,400,40
+all pairs,100,4950,19792,2882

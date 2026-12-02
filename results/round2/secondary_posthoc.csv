@@ -1,0 +1,2 @@
+family,model,test_mean_rmse,test_pair_rmse,test_pair_r,test_order3_rmse,test_order4_rmse,train_pair_rmse,seconds
+classical,"Ising, all pairs (post hoc refit)",0.0026961634529736912,0.011967319794191304,0.9939444624254972,0.0048551922668768795,0.025254393184050917,0.0017123384386774168,787

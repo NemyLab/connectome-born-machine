@@ -1,0 +1,145 @@
+{
+ "protocol": {
+  "set": "pilot",
+  "backend": "ibm_aachen",
+  "mode": "cz_twirled",
+  "fractional_gates": false,
+  "shots_per_circuit": 20000,
+  "repeats": 2,
+  "shots_per_pub": 10000,
+  "calibration_shots": 10000,
+  "dynamical_decoupling": "XY4",
+  "gate_twirling": true,
+  "measurement_twirling": false,
+  "order_seed": 2026,
+  "dry_run": false,
+  "created_utc": "2026-11-27T13:47:22.120173+00:00",
+  "versions": {
+   "qiskit": "2.6.2",
+   "qiskit_ibm_runtime": "0.52.1"
+  }
+ },
+ "circuits": [
+  {
+   "id": "n34_cap6_anatomy",
+   "n": 34,
+   "physical_qubits": [
+    68,
+    65,
+    125,
+    56,
+    67,
+    88,
+    78,
+    62,
+    89,
+    82,
+    64,
+    66,
+    83,
+    63,
+    81,
+    87,
+    97,
+    76,
+    121,
+    86,
+    116,
+    100,
+    107,
+    101,
+    77,
+    102,
+    117,
+    85,
+    106,
+    84,
+    96,
+    103,
+    105,
+    104
+   ],
+   "transpiler_seed": 4,
+   "two_qubit_gates": 659,
+   "two_qubit_depth": 189,
+   "estimated_fidelity": 0.18556318950432504,
+   "worst_two_qubit_error": 0.008946514981865189,
+   "uses_coupler_above_limit": false
+  },
+  {
+   "id": "n34_cap6_rewired_1",
+   "n": 34,
+   "physical_qubits": [
+    66,
+    64,
+    80,
+    126,
+    67,
+    68,
+    106,
+    123,
+    65,
+    122,
+    86,
+    87,
+    117,
+    124,
+    81,
+    120,
+    107,
+    125,
+    101,
+    77,
+    121,
+    82,
+    116,
+    88,
+    97,
+    100,
+    96,
+    83,
+    102,
+    85,
+    84,
+    104,
+    105,
+    103
+   ],
+   "transpiler_seed": 3,
+   "two_qubit_gates": 751,
+   "two_qubit_depth": 213,
+   "estimated_fidelity": 0.14465725456674694,
+   "worst_two_qubit_error": 0.005439639220032766,
+   "uses_coupler_above_limit": false
+  }
+ ],
+ "jobs": [
+  {
+   "job_id": "dc4ojs56efjc7396ge9g",
+   "pubs": [
+    {
+     "id": "n34_cap6_rewired_1",
+     "repeat": 1
+    },
+    {
+     "id": "n34_cap6_anatomy",
+     "repeat": 1
+    },
+    {
+     "id": "n34_cap6_anatomy",
+     "repeat": 0
+    },
+    {
+     "id": "n34_cap6_rewired_1",
+     "repeat": 0
+    },
+    {
+     "id": "cal0"
+    },
+    {
+     "id": "cal1"
+    }
+   ]
+  }
+ ]
+}

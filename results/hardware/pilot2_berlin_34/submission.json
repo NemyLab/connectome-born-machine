@@ -1,0 +1,199 @@
+{
+ "protocol": {
+  "set": "pilot2_ibm_berlin_34",
+  "backend": "ibm_berlin",
+  "mode": "cz_twirled",
+  "fractional_gates": false,
+  "shots_per_circuit": 20000,
+  "repeats": 2,
+  "shots_per_pub": 10000,
+  "calibration_shots": 10000,
+  "dynamical_decoupling": "XY4",
+  "gate_twirling": true,
+  "measurement_twirling": false,
+  "order_seed": 2026,
+  "dry_run": false,
+  "created_utc": "2026-11-27T16:02:43.013652+00:00",
+  "versions": {
+   "qiskit": "2.6.2",
+   "qiskit_ibm_runtime": "0.52.1"
+  }
+ },
+ "circuits": [
+  {
+   "id": "dev_ibm_berlin_34_anatomy",
+   "n": 34,
+   "physical_qubits": [
+    118,
+    119,
+    104,
+    103,
+    108,
+    74,
+    63,
+    117,
+    73,
+    109,
+    114,
+    113,
+    115,
+    62,
+    72,
+    64,
+    65,
+    97,
+    87,
+    105,
+    89,
+    98,
+    76,
+    86,
+    107,
+    77,
+    99,
+    106,
+    88,
+    116,
+    96,
+    78,
+    85,
+    75
+   ],
+   "transpiler_seed": 0,
+   "two_qubit_gates": 100,
+   "two_qubit_depth": 22,
+   "estimated_fidelity": 0.372063808126271,
+   "worst_two_qubit_error": 0.023046095645033376,
+   "uses_coupler_above_limit": false
+  },
+  {
+   "id": "dev_ibm_berlin_34_random_1",
+   "n": 34,
+   "physical_qubits": [
+    65,
+    108,
+    96,
+    116,
+    117,
+    109,
+    85,
+    99,
+    63,
+    75,
+    64,
+    114,
+    98,
+    86,
+    119,
+    87,
+    115,
+    97,
+    106,
+    62,
+    104,
+    76,
+    77,
+    72,
+    74,
+    118,
+    107,
+    73,
+    103,
+    105,
+    78,
+    88,
+    89,
+    113
+   ],
+   "transpiler_seed": 0,
+   "two_qubit_gates": 100,
+   "two_qubit_depth": 18,
+   "estimated_fidelity": 0.37169693229804907,
+   "worst_two_qubit_error": 0.023046095645033376,
+   "uses_coupler_above_limit": false
+  },
+  {
+   "id": "dev_ibm_berlin_34_random_2",
+   "n": 34,
+   "physical_qubits": [
+    113,
+    72,
+    106,
+    75,
+    73,
+    77,
+    117,
+    88,
+    114,
+    108,
+    74,
+    116,
+    62,
+    76,
+    115,
+    85,
+    109,
+    118,
+    78,
+    97,
+    87,
+    98,
+    107,
+    64,
+    65,
+    63,
+    96,
+    105,
+    119,
+    99,
+    104,
+    89,
+    86,
+    103
+   ],
+   "transpiler_seed": 0,
+   "two_qubit_gates": 100,
+   "two_qubit_depth": 24,
+   "estimated_fidelity": 0.372737584766836,
+   "worst_two_qubit_error": 0.023046095645033376,
+   "uses_coupler_above_limit": false
+  }
+ ],
+ "jobs": [
+  {
+   "job_id": "dc4qj92u8vcc73eukpf0",
+   "pubs": [
+    {
+     "id": "dev_ibm_berlin_34_anatomy",
+     "repeat": 0
+    },
+    {
+     "id": "dev_ibm_berlin_34_anatomy",
+     "repeat": 1
+    },
+    {
+     "id": "dev_ibm_berlin_34_random_2",
+     "repeat": 1
+    },
+    {
+     "id": "dev_ibm_berlin_34_random_1",
+     "repeat": 1
+    },
+    {
+     "id": "dev_ibm_berlin_34_random_2",
+     "repeat": 0
+    },
+    {
+     "id": "dev_ibm_berlin_34_random_1",
+     "repeat": 0
+    },
+    {
+     "id": "cal0"
+    },
+    {
+     "id": "cal1"
+    }
+   ]
+  }
+ ]
+}

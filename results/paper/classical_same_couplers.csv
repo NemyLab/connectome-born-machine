@@ -1,0 +1,22 @@
+set,circuit,model,explained
+aachen_34,(all pairs),"thresholded Gaussian, all pairs",0.9924317087033535
+aachen_34,anatomy,Gaussian graphical model on the same couplers,0.188998328630531
+aachen_34,anatomy,"IQP circuit, no noise",0.1645798353091099
+aachen_34,proximity,Gaussian graphical model on the same couplers,0.17314575175498303
+aachen_34,proximity,"IQP circuit, no noise",0.15639581060305308
+aachen_34,binned,Gaussian graphical model on the same couplers,0.33988851243343643
+aachen_34,binned,"IQP circuit, no noise",0.28597125348428265
+aachen_34,raw_homotopic,Gaussian graphical model on the same couplers,0.4715493396894155
+aachen_34,raw_homotopic,"IQP circuit, no noise",0.40813551773833534
+berlin_34,(all pairs),"thresholded Gaussian, all pairs",0.9924317087033535
+berlin_34,anatomy,Gaussian graphical model on the same couplers,0.3758664093938392
+berlin_34,anatomy,"IQP circuit, no noise",0.29195856446497126
+berlin_34,proximity,Gaussian graphical model on the same couplers,0.18971330566262268
+berlin_34,proximity,"IQP circuit, no noise",0.16906288065840436
+berlin_34,binned,Gaussian graphical model on the same couplers,0.4126487048856319
+berlin_34,binned,"IQP circuit, no noise",0.33570874818561325
+berlin_34,raw_homotopic,Gaussian graphical model on the same couplers,0.5613002159626835
+berlin_34,raw_homotopic,"IQP circuit, no noise",0.5220310258251493
+berlin_100,(all pairs),"thresholded Gaussian, all pairs",0.9889656099544665
+berlin_100,anatomy,Gaussian graphical model on the same couplers,0.2159808676441195
+berlin_100,anatomy,"IQP circuit, no noise",0.15055211045263883

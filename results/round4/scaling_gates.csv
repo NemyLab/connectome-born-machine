@@ -1,0 +1,9 @@
+graph,pair_gates,lattice,cz,cz_depth
+top 3% (150),150,square 12x10,597,68
+top 3% (150),150,heavy-hex (115 qubits),860,111
+top 5% (248),248,square 12x10,1191,107
+top 5% (248),248,heavy-hex (115 qubits),1727,175
+at most 3 per region,150,square 12x10,621,62
+at most 3 per region,150,heavy-hex (115 qubits),960,85
+at most 4 per region,200,square 12x10,956,117
+at most 4 per region,200,heavy-hex (115 qubits),1327,175

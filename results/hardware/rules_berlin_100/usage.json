@@ -1,0 +1,92 @@
+[
+ {
+  "job_id": "dc5boqd6efjc73971stg",
+  "usage": 534,
+  "metrics": {
+   "caller": "qiskit",
+   "qiskit_version": "qiskit_ibm_runtime-0.52.1,qiskit-2.6.2*,qiskit_aer-0.18.4",
+   "timestamps": {
+    "created": "2026-11-28T11:35:05.987113Z",
+    "finished": "2026-11-28T11:44:18.530536Z",
+    "running": "2026-11-28T11:35:09.227371Z"
+   },
+   "usage": {
+    "qpu_charge_time_seconds": 534,
+    "value": 8.890888,
+    "unit": "resource_units",
+    "status": "complete",
+    "details": [
+     {
+      "value": 8.890888,
+      "unit": "resource_units",
+      "metric": {
+       "id": "caffe3ca-729c-5750-8777-df63bbf8bfd9",
+       "value": 534
+      }
+     }
+    ]
+   },
+   "circuits_execution_time_ns": 530334600960
+  }
+ },
+ {
+  "job_id": "dc5bot4lqs7c738q92ig",
+  "usage": 534,
+  "metrics": {
+   "caller": "qiskit",
+   "qiskit_version": "qiskit_ibm_runtime-0.52.1,qiskit-2.6.2*,qiskit_aer-0.18.4",
+   "timestamps": {
+    "created": "2026-11-28T11:35:16.911718Z",
+    "finished": "2026-11-28T11:56:13.060785Z",
+    "running": "2026-11-28T11:35:17.815493Z"
+   },
+   "usage": {
+    "qpu_charge_time_seconds": 534,
+    "value": 8.890755,
+    "unit": "resource_units",
+    "status": "complete",
+    "details": [
+     {
+      "value": 8.890755,
+      "unit": "resource_units",
+      "metric": {
+       "id": "caffe3ca-729c-5750-8777-df63bbf8bfd9",
+       "value": 534
+      }
+     }
+    ]
+   },
+   "circuits_execution_time_ns": 530326587392
+  }
+ },
+ {
+  "job_id": "dc5bovt6efjc73971t30",
+  "usage": 534,
+  "metrics": {
+   "caller": "qiskit",
+   "qiskit_version": "qiskit_ibm_runtime-0.52.1,qiskit-2.6.2*,qiskit_aer-0.18.4",
+   "timestamps": {
+    "created": "2026-11-28T11:35:27.907541Z",
+    "finished": "2026-11-28T12:05:04.850439Z",
+    "running": "2026-11-28T11:35:29.312837Z"
+   },
+   "usage": {
+    "qpu_charge_time_seconds": 534,
+    "value": 8.890784,
+    "unit": "resource_units",
+    "status": "complete",
+    "details": [
+     {
+      "value": 8.890784,
+      "unit": "resource_units",
+      "metric": {
+       "id": "caffe3ca-729c-5750-8777-df63bbf8bfd9",
+       "value": 534
+      }
+     }
+    ]
+   },
+   "circuits_execution_time_ns": 530328344320
+  }
+ }
+]

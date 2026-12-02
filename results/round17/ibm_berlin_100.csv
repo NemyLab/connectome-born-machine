@@ -1,0 +1,10 @@
+circuit,rule,seeds,couplers,homotopic_on_couplers,explained_pred
+raw_s10,raw,10-14,150,1,0.1305162272538013
+raw_s20,raw,20-24,150,3,0.10646681342597486
+raw_s30,raw,30-34,150,1,0.12122242160771746
+proximity_s0,proximity,0-4,150,4,0.11334149283530015
+proximity_s10,proximity,10-14,150,0,0.11606200788329324
+proximity_s20,proximity,20-24,150,0,0.09280946053579875
+proximity_s30,proximity,30-34,150,1,0.0831954983836497
+binned_s0,binned,0-4,150,3,0.08854128653784121
+raw_homotopic_s0,raw_homotopic,0-4,150,41,0.18624585919303038

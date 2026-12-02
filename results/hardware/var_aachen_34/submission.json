@@ -1,0 +1,302 @@
+{
+ "protocol": {
+  "set": "var_ibm_aachen_34",
+  "backend": "ibm_aachen",
+  "mode": "cz_twirled",
+  "fractional_gates": false,
+  "shots_per_circuit": 100000,
+  "repeats": 5,
+  "shots_per_pub": 20000,
+  "calibration_shots": 20000,
+  "dynamical_decoupling": "XY4",
+  "gate_twirling": true,
+  "measurement_twirling": false,
+  "rep_delay": null,
+  "order_seed": 2026,
+  "dry_run": false,
+  "created_utc": "2026-11-27T22:14:16.100245+00:00",
+  "versions": {
+   "qiskit": "2.6.2",
+   "qiskit_ibm_runtime": "0.52.1"
+  }
+ },
+ "circuits": [
+  {
+   "id": "var_ibm_aachen_34_proximity",
+   "n": 34,
+   "physical_qubits": [
+    61,
+    108,
+    96,
+    83,
+    106,
+    82,
+    76,
+    64,
+    102,
+    107,
+    103,
+    62,
+    63,
+    104,
+    105,
+    80,
+    81,
+    86,
+    88,
+    68,
+    97,
+    85,
+    70,
+    89,
+    67,
+    71,
+    84,
+    77,
+    87,
+    66,
+    65,
+    58,
+    78,
+    69
+   ],
+   "transpiler_seed": 0,
+   "two_qubit_gates": 72,
+   "two_qubit_depth": 14,
+   "estimated_fidelity": 0.696932893488029,
+   "worst_two_qubit_error": 0.008946514981865189,
+   "uses_coupler_above_limit": false
+  },
+  {
+   "id": "var_ibm_aachen_34_volume",
+   "n": 34,
+   "physical_qubits": [
+    104,
+    102,
+    63,
+    89,
+    103,
+    88,
+    97,
+    76,
+    107,
+    58,
+    105,
+    78,
+    61,
+    106,
+    108,
+    87,
+    86,
+    82,
+    83,
+    64,
+    70,
+    96,
+    65,
+    84,
+    80,
+    66,
+    71,
+    81,
+    69,
+    62,
+    68,
+    67,
+    85,
+    77
+   ],
+   "transpiler_seed": 0,
+   "two_qubit_gates": 72,
+   "two_qubit_depth": 14,
+   "estimated_fidelity": 0.6982186495852266,
+   "worst_two_qubit_error": 0.008946514981865189,
+   "uses_coupler_above_limit": false
+  },
+  {
+   "id": "var_ibm_aachen_34_binned",
+   "n": 34,
+   "physical_qubits": [
+    82,
+    62,
+    67,
+    106,
+    81,
+    108,
+    76,
+    71,
+    83,
+    77,
+    103,
+    97,
+    69,
+    102,
+    80,
+    65,
+    63,
+    78,
+    89,
+    61,
+    105,
+    87,
+    84,
+    88,
+    58,
+    66,
+    85,
+    104,
+    107,
+    70,
+    68,
+    96,
+    86,
+    64
+   ],
+   "transpiler_seed": 0,
+   "two_qubit_gates": 72,
+   "two_qubit_depth": 12,
+   "estimated_fidelity": 0.6971082653868946,
+   "worst_two_qubit_error": 0.008946514981865189,
+   "uses_coupler_above_limit": false
+  },
+  {
+   "id": "var_ibm_aachen_34_raw_homotopic",
+   "n": 34,
+   "physical_qubits": [
+    61,
+    102,
+    107,
+    88,
+    82,
+    89,
+    108,
+    63,
+    70,
+    83,
+    62,
+    80,
+    84,
+    66,
+    67,
+    106,
+    71,
+    76,
+    103,
+    97,
+    87,
+    86,
+    78,
+    104,
+    64,
+    69,
+    96,
+    77,
+    81,
+    85,
+    65,
+    68,
+    105,
+    58
+   ],
+   "transpiler_seed": 0,
+   "two_qubit_gates": 72,
+   "two_qubit_depth": 16,
+   "estimated_fidelity": 0.6962931122581711,
+   "worst_two_qubit_error": 0.008946514981865189,
+   "uses_coupler_above_limit": false
+  }
+ ],
+ "jobs": [
+  {
+   "job_id": "dc501eslqs7c738pulb0",
+   "pubs": [
+    {
+     "id": "var_ibm_aachen_34_binned",
+     "repeat": 4
+    },
+    {
+     "id": "var_ibm_aachen_34_raw_homotopic",
+     "repeat": 3
+    },
+    {
+     "id": "var_ibm_aachen_34_proximity",
+     "repeat": 0
+    },
+    {
+     "id": "var_ibm_aachen_34_volume",
+     "repeat": 4
+    },
+    {
+     "id": "var_ibm_aachen_34_binned",
+     "repeat": 3
+    },
+    {
+     "id": "var_ibm_aachen_34_proximity",
+     "repeat": 1
+    },
+    {
+     "id": "var_ibm_aachen_34_volume",
+     "repeat": 1
+    },
+    {
+     "id": "var_ibm_aachen_34_raw_homotopic",
+     "repeat": 0
+    },
+    {
+     "id": "var_ibm_aachen_34_proximity",
+     "repeat": 2
+    },
+    {
+     "id": "var_ibm_aachen_34_binned",
+     "repeat": 2
+    },
+    {
+     "id": "var_ibm_aachen_34_binned",
+     "repeat": 1
+    },
+    {
+     "id": "var_ibm_aachen_34_volume",
+     "repeat": 3
+    },
+    {
+     "id": "var_ibm_aachen_34_raw_homotopic",
+     "repeat": 2
+    },
+    {
+     "id": "var_ibm_aachen_34_raw_homotopic",
+     "repeat": 1
+    },
+    {
+     "id": "var_ibm_aachen_34_proximity",
+     "repeat": 3
+    },
+    {
+     "id": "var_ibm_aachen_34_volume",
+     "repeat": 0
+    },
+    {
+     "id": "var_ibm_aachen_34_raw_homotopic",
+     "repeat": 4
+    },
+    {
+     "id": "var_ibm_aachen_34_volume",
+     "repeat": 2
+    },
+    {
+     "id": "var_ibm_aachen_34_proximity",
+     "repeat": 4
+    },
+    {
+     "id": "var_ibm_aachen_34_binned",
+     "repeat": 0
+    },
+    {
+     "id": "cal0"
+    },
+    {
+     "id": "cal1"
+    }
+   ]
+  }
+ ]
+}

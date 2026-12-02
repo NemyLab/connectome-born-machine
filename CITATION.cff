@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the repository. The reference of the accompanying article will be added on publication."
+title: "connectome-born-machine: connectome-guided qubit layout for a quantum generative model of brain activity"
+type: software
+authors:
+  - family-names: "Němý"
+    given-names: "Milan"
+    orcid: "https://orcid.org/0000-0002-4870-1354"
+    affiliation: "Czech Institute of Informatics, Robotics and Cybernetics, Czech Technical University in Prague; Karolinska Institutet"
+version: "1.0.0"
+date-released: "2026-12-01"
+license: MIT
+repository-code: "https://github.com/NemyLab/connectome-born-machine"
