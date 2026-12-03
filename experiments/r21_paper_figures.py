@@ -71,10 +71,10 @@ def hexpatch(a, x0, colors, title, strong):
 a = fig.add_axes([0.025, 0.0, 0.62, 0.47]); guided = [NET[k] for k in (0, 0, 0, 1, 1, 1, 2, 2, 3, 3, 4, 4, 5, 5)]; rnd = list(np.array(guided)[rng.permutation(14)])
 hexpatch(a, 0, guided, "connectome-guided", {0, 1, 3, 4, 6, 8, 10, 13}); hexpatch(a, 4.1, rnd, "random (control)", {5})
 a.text(2.65, -1.75, "same qubits, couplers, gates and noise;\nonly the assignment of regions differs", ha="center", fontsize=6.5, color="#555"); a.text(2.65, -2.45, "thick line: coupler joins strongly co-active regions", ha="center", fontsize=6.5, color="#555")
-a.set_xlim(-1.4, 6.9); a.set_ylim(-2.7, 1.75); a.set_aspect("equal"); a.axis("off"); a.text(-1.4, 2.12, "c  Which region sits on which qubit?",  fontsize=8, fontweight="bold")
+a.set_xlim(-1.4, 6.9); a.set_ylim(-2.7, 1.75); a.set_aspect("equal"); a.axis("off"); fig.text(0.02, 0.478, "c  Which region sits on which qubit?",  fontsize=8, fontweight="bold")
 # (d) evaluation
 a = fig.add_axes([0.755, 0.085, 0.215, 0.30]); m = load(["main_berlin_100"]); vals = [m[m.g == "random"].hw.mean(), m[m.g == "count"].hw.iloc[0]]
 a.bar([0, 1], vals, color=[C["random"], C["count"]], width=0.55); a.scatter(np.zeros(10) + rng.uniform(-0.15, 0.15, 10), m[m.g == "random"].hw, s=8, color="#555", zorder=3)
 for x, v, dy in zip([0, 1], vals, [2.0, 0.5]): a.text(x, v + dy, f"{v:.1f}%", ha="center", fontsize=7.5)
-a.set_xticks([0, 1], ["random", "guided"]); a.set_ylabel("Hardware explained share,\n60 test subjects (%)", fontsize=7); a.set_ylim(0, 15.5); a.tick_params(length=2, width=0.5); a.text(-1.3, 17.6, "d  Evaluation (100 regions)",  fontsize=8, fontweight="bold")
+a.set_xticks([0, 1], ["random", "guided"]); a.set_ylabel("Hardware explained share,\n60 test subjects (%)", fontsize=7); a.set_ylim(0, 15.5); a.tick_params(length=2, width=0.5); fig.text(0.66, 0.478, "d  Evaluation (100 regions)",  fontsize=8, fontweight="bold")
 export(fig, 1, "fig_design")

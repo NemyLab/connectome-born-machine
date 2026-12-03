@@ -1,5 +1,6 @@
 """Figure 2: the 34 brain areas on the 34-qubit patches of ibm_aachen and ibm_berlin for three layouts. Nodes = qubits,
-coloured by network family and labelled with subnetwork (upper character) and hemisphere (lower character); line
+coloured by network family, labelled with the subnetwork and drawn as a circle (left hemisphere) or a square
+(right hemisphere); line
 width = pairwise correlation coefficient of the two areas in the rs-fMRI of the test subjects
 (hardware/predictions/target_34.npz), so that the figure can be drawn without the raw data. Drawn at the final
 width of 170 mm; every label is at least 6 pt."""
@@ -15,10 +16,10 @@ n = 34; te = np.load(ROOT / "hardware/predictions/target_34.npz")
 c = te["conn"] / np.sqrt(np.outer(1 - te["mean"] ** 2, 1 - te["mean"] ** 2))
 FAM = {"Vis": "#4c78a8", "SomMot": "#59a14f", "DorsAttn": "#9c755f", "SalVentAttn": "#b279a2", "Limbic": "#bab0ac", "Cont": "#f28e2b", "Default": "#e15759", "TempPar": "#76b7b2"}
 LEG = {"Vis": "Visual (C, central; P, peripheral)", "SomMot": "Somatomotor (A, B)", "DorsAttn": "Dorsal attention (A, B)", "SalVentAttn": "Salience/ventral attention (A, B)",
-       "Limbic": "Limbic (A, B)", "Cont": "Control (A, B, C)", "Default": "Default mode (A, B, C)", "TempPar": "Temporoparietal (TP)"}
+       "Limbic": "Limbic (A, B)", "Cont": "Control (A, B, C)", "Default": "Default mode (A, B, C)", "TempPar": "Temporoparietal (T)"}
 fam = lambda net: next(k for k in FAM if net.startswith(k))
 ABB = {"VisCent": "C", "VisPeri": "P", "SomMotA": "A", "SomMotB": "B", "DorsAttnA": "A", "DorsAttnB": "B", "SalVentAttnA": "A", "SalVentAttnB": "B",
-       "LimbicA": "A", "LimbicB": "B", "ContA": "A", "ContB": "B", "ContC": "C", "DefaultA": "A", "DefaultB": "B", "DefaultC": "C", "TempPar": "TP"}
+       "LimbicA": "A", "LimbicB": "B", "ContA": "A", "ContB": "B", "ContC": "C", "DefaultA": "A", "DefaultB": "B", "DefaultC": "C", "TempPar": "T"}
 INK, MUTE = "#1f2430", "#6b7280"
 def positions(tag):
     """Graph of the couplers of a patch and node positions with equal coupler lengths."""
@@ -48,7 +49,7 @@ for tag, _ in ROWS:
     G, pos = positions(tag); xy = np.array(list(pos.values())); lo, hi = xy.min(0) - PAD, xy.max(0) + PAD; geo.append((G, pos, lo, hi))
 U = min(PANEL / (hi[0] - lo[0]) for _, _, lo, hi in geo)   # inches per coupler length, the same in all panels
 D = 0.74 * U * 72                                        # node diameter in points: couplers stay visible between neighbouring qubits
-HEAD, GAP, FOOT = 0.42, 0.10, 0.78                       # inches: titles above each row, space between rows, legend
+HEAD, GAP, FOOT = 0.42, 0.10, 0.80                       # inches: titles above each row, space between rows, legend
 heights = [(hi[1] - lo[1]) * U for _, _, lo, hi in geo]; H = sum(heights) + len(ROWS) * HEAD + GAP + FOOT
 fig = plt.figure(figsize=(W, H)); y_top = H
 for (tag, rowname), (G, pos, lo, hi), h in zip(ROWS, geo, heights):
@@ -63,12 +64,13 @@ for (tag, rowname), (G, pos, lo, hi), h in zip(ROWS, geo, heights):
             a.plot([pos[u][0], pos[v][0]], [pos[u][1], pos[v][1]], color=INK if wt > 0 else "#a8a8a8", lw=0.5 + 6.0 * max(wt, 0), alpha=0.9 if wt > 0 else 0.85, solid_capstyle="round", zorder=1)
         for q in G.nodes:
             hemi, net = GROUP_NAMES[reg_at[q]]
-            a.scatter(*pos[q], s=D ** 2, color=FAM[fam(net)], edgecolor="white", lw=0.6, zorder=2)
-            a.text(pos[q][0], pos[q][1], f"{ABB[net]}\n{hemi[0]}", ha="center", va="center", fontsize=6.0, color="white", fontweight="bold", linespacing=0.92, zorder=3)
+            left = hemi[0] == "L"   # circle: left hemisphere; square: right hemisphere (same width as the circle)
+            a.scatter(*pos[q], s=D ** 2 if left else (0.9 * D) ** 2, marker="o" if left else "s", color=FAM[fam(net)], edgecolor="white", lw=0.6, zorder=2)
+            a.text(pos[q][0], pos[q][1], ABB[net], ha="center", va="center_baseline", fontsize=7.0, color="white", fontweight="bold", zorder=3)
     y_top -= h + GAP
 handles = [plt.Line2D([], [], marker="o", ls="", color=col, markersize=6, label=LEG[k]) for k, col in FAM.items()]
-fig.legend(handles=handles, loc="lower center", ncol=3, frameon=False, fontsize=7, bbox_to_anchor=(0.5, 0.22 / H), columnspacing=1.6, handletextpad=0.2, labelspacing=0.5)
-fig.text(0.5, 0.09 / H, "Label of each qubit: subnetwork (upper character) and hemisphere (lower character; L, left; R, right)", ha="center", va="center", color=INK, fontsize=7)
+handles += [plt.Line2D([], [], marker="o", ls="", color="#6b7280", markersize=6, label="Circle: left hemisphere"), plt.Line2D([], [], marker="s", ls="", color="#6b7280", markersize=5.4, label="Square: right hemisphere")]
+fig.legend(handles=handles, loc="lower center", ncol=3, frameon=False, fontsize=7, bbox_to_anchor=(0.5, 0.05 / H), columnspacing=1.6, handletextpad=0.2, labelspacing=0.5)
 OUT = ROOT / "figures"; OUT.mkdir(exist_ok=True)
 for ext, kw in ((".pdf", {}), (".svg", {}), (".png", {"dpi": 600}), (".tiff", {"dpi": 600, "pil_kwargs": {"compression": "tiff_lzw"}})): fig.savefig(OUT / f"Figure_2{ext}", **kw)
 fig.savefig(ROOT / "results/hardware/fig_layouts.png", dpi=300); fig.savefig(ROOT / "results/hardware/fig_layouts.pdf")
