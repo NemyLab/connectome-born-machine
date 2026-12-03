@@ -16,6 +16,7 @@ The circuits are classically simulable; no quantum advantage is claimed.
 | `src/cbm/` | Library: classical estimator and training of IQP circuits (`fast.py`), circuits (`circuits.py`), layout search (`graphs.py`), binary representations and surrogates (`representations.py`), classical reference models (`baselines.py`), data access (`data.py`) |
 | `experiments/` | Analysis scripts, numbered in the order in which they were written (`r2_*` to `r21_*`) |
 | `hardware/` | Submission, collection and analysis of the runs on the quantum processors; see `hardware/README.md` |
+| `figures/` | Figures 1 to 5 of the article at the final width of 170 mm, as PDF and SVG (vector) and as PNG and TIFF (600 dpi) |
 | `results/hardware/` | One folder per run: submitted circuits and settings (`submission.json`), raw measurement outcomes (`raw/*.npy`), calibration, usage and the table of outcome measures (`aim1_table.csv`) |
 | `results/paper/` | Tables of the statistical analyses and the supplementary tables (`supplement/`, CSV and xlsx) |
 | `results/replication200/` | Replication with the Schaefer parcellation with 200 regions |

@@ -7,7 +7,7 @@ authors:
     given-names: "Milan"
     orcid: "https://orcid.org/0000-0002-4870-1354"
     affiliation: "Czech Institute of Informatics, Robotics and Cybernetics, Czech Technical University in Prague; Karolinska Institutet"
-version: "1.0.0"
-date-released: "2026-12-01"
+version: "1.0.2"
+date-released: "2026-12-03"
 license: MIT
 repository-code: "https://github.com/NemyLab/connectome-born-machine"
