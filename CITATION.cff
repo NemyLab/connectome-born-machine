@@ -3,7 +3,7 @@ message: "If you use this code or these results, please cite the repository. The
 title: "connectome-born-machine: connectome-guided qubit layout for a quantum generative model of brain activity"
 type: software
 authors:
-  - family-names: "Němý"
+  - family-names: "Nemy"
     given-names: "Milan"
     orcid: "https://orcid.org/0000-0002-4870-1354"
     affiliation: "Czech Institute of Informatics, Robotics and Cybernetics, Czech Technical University in Prague; Karolinska Institutet"
