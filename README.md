@@ -1,7 +1,7 @@
 # connectome-born-machine
 
 Code, circuits, raw measurement outcomes and result tables of the study
-"Connectome-guided qubit layout for a quantum generative model of brain activity" (Milan Němý).
+"Connectome-guided qubit layout for a quantum generative model of brain activity" (Milan Nemy).
 
 An instantaneous quantum polynomial (IQP) circuit Born machine with one qubit per brain region is trained
 classically on binarised resting-state fMRI of the Human Connectome Project and sampled on two IBM quantum

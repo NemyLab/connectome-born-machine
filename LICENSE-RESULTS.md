@@ -5,7 +5,7 @@ quantum processors, trained circuit parameters and figures) are licensed
 under the Creative Commons Attribution 4.0 International licence (CC BY 4.0):
 https://creativecommons.org/licenses/by/4.0/
 
-Copyright (c) 2026 Milan Němý
+Copyright (c) 2026 Milan Nemy
 
 The code (`src/`, `experiments/`, `hardware/*.py`, `tools/`, `tests/`) is licensed under the MIT licence
 (file `LICENSE`).
