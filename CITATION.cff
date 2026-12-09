@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this code or these results, please cite the repository. The reference of the accompanying article will be added on publication."
+message: "If you use this code or these results, please cite the repository and the accompanying preprint. The journal reference will be added on publication."
 title: "connectome-born-machine: connectome-guided qubit layout for a quantum generative model of brain activity"
 type: software
 authors:
@@ -11,3 +11,16 @@ version: "1.0.2"
 date-released: "2026-12-03"
 license: MIT
 repository-code: "https://github.com/NemyLab/connectome-born-machine"
+preferred-citation:
+  type: article
+  title: "Connectome-guided qubit layout for a quantum generative model of brain activity"
+  authors:
+    - family-names: "Nemy"
+      given-names: "Milan"
+      orcid: "https://orcid.org/0000-0002-4870-1354"
+  year: 2026
+  url: "https://arxiv.org/abs/2612.13528"
+  identifiers:
+    - type: other
+      value: "arXiv:2612.13528"
+      description: "arXiv preprint"

@@ -3,6 +3,8 @@
 Code, circuits, raw measurement outcomes and result tables of the study
 "Connectome-guided qubit layout for a quantum generative model of brain activity" (Milan Nemy).
 
+Preprint: [arXiv:2612.13528](https://arxiv.org/abs/2612.13528).
+
 An instantaneous quantum polynomial (IQP) circuit Born machine with one qubit per brain region is trained
 classically on binarised resting-state fMRI of the Human Connectome Project and sampled on two IBM quantum
 processors (`ibm_aachen`, `ibm_berlin`). The circuit has one two-qubit gate on each coupler of a fixed patch
